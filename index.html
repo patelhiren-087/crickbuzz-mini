@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Mini Crickbuzz</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+
+<body class="bg-slate-900 text-white min-h-screen">
+
+    <div class="max-w-4xl mx-auto p-6">
+
+        <h1 class="text-4xl font-bold text-center text-green-400 mb-8">
+            🏏 Mini Crickbuzz
+        </h1>
+
+        <div class="flex justify-center gap-4 mb-8">
+            <button onclick="createTeam()" class="btn bg-blue-600">Create Team</button>
+            <button onclick="listTeams()" class="btn bg-indigo-600">View Teams</button>
+            <button onclick="scheduleMatch()" class="btn bg-purple-600">Schedule Match</button>
+            <button onclick="resetAll()" class="btn bg-red-600">RESET</button>
+        </div>
+
+        <div class="text-center space-y-2">
+            <a href="admin.html" class="block text-green-400 underline font-semibold">
+                🧑‍✈️ Open Admin Panel
+            </a>
+
+            <a id="viewerLink" href="#" target="_blank" class="block text-yellow-400 underline font-semibold hidden">
+                👀 Open Viewer Page
+            </a>
+        </div>
+
+       
+
+        <div id="output" class="bg-slate-800 rounded-xl p-6 min-h-[200px]"></div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+    <style>
+        .btn {
+            padding: 12px 20px;
+            border-radius: 12px;
+            font-weight: 600;
+        }
+    </style>
+
+</body>
+
+</html>
