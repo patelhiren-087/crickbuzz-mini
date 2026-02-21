@@ -44,9 +44,7 @@ function createTeam() {
     html: `
       <input id="teamName" class="swal2-input" placeholder="Team Name">
       <textarea id="players" class="swal2-textarea"
-        placeholder="Players (comma separated)">
-      </textarea>
-    `,
+      placeholder="Enter Player names (comma separated)"></textarea>`,
     confirmButtonText: "Save Team",
     preConfirm: () => {
       const name = document.getElementById("teamName").value.trim();
